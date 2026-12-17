@@ -7,11 +7,11 @@ Systems and ICT Engineering student working on deep learning, computer vision an
 
 🛠️ Tech
 
-Languages: Python · SQL · C++
-ML / Vision: PyTorch · TensorFlow / Keras · OpenCV · scikit-learn
-Data: pandas · NumPy · Matplotlib · R 
-Databases: [ MySQL ]
-Other: Git · Linux · [Figma for UI] ·
+- Languages: Python · SQL · C++
+- ML / Vision: PyTorch · TensorFlow / Keras · OpenCV · scikit-learn
+- Data: pandas · NumPy · Matplotlib · R 
+- Databases: [ MySQL ]
+- Other: Git · Linux · [Figma for UI] ·
 
 📌 Featured projects
 Project	What it does	Stack
