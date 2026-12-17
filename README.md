@@ -1,11 +1,11 @@
 # naomi.env
 Hi, I'm Naomii 👋
 
-Systems and ICT Engineering student working on deep learning, computer vision and data analysis, with a background in software development and UI design.
+Systems and ICT Engineering student working on deep learning, computer vision and data analysis.
 
 📍 Guatemala · 🌎 Spanish / English
 
-🛠️ Tech I use
+🛠️ Tech
 
 Languages: Python · SQL · C++
 ML / Vision: PyTorch · TensorFlow / Keras · OpenCV · scikit-learn
